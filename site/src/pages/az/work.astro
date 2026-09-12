@@ -51,7 +51,7 @@ const divisionNamesAz: Record<string, string> = {
               <div class="project-card__placeholder"></div>
             )}
             <div class="project-card__content">
-              <span class="project-card__division">{divisionNamesAz[p.division] || p.division}</span>
+              <span class="project-card__division">{Array.isArray(p.division) ? (divisionNamesAz[p.division[0]] || p.division[0]) : (divisionNamesAz[p.division] || p.division)}</span>
               <h3>{p.title}</h3>
               <p>{p.summary}</p>
             </div>

@@ -1,20 +1,18 @@
 ---
-name: "EduSphere Portal"
+name: "Allied Legal Partners"
 logo: "/images/clients/ai/8.jpg"
+url: "https://alplaw.az"
 divisions:
   - "digital-systems-ai"
-industry: "Təhsil Texnologiyaları"
-format: "İnteraktiv Veb Platforma"
-tech:
-  - "React"
-  - "Node.js"
-  - "GraphQL"
-  - "PostgreSQL"
+  - "product-design"
+industry: "Hüquq"
+format: "Veb-Sayt, Dizayn, E-poçt Xidmətləri, Hostinq"
 order: 9
 ---
 
-EduSphere interaktiv onlayn məktəbdir. Biz canlı sinif otağını və tələbə metrikası portalını dizayn etdik və hazırladıq.
+Allied Legal Partners hüquq xidmətləri şirkətidir. Biz veb-sayt dizaynı və inkişafı, vizual dizayn, e-poçt xidmətləri və hostinq infrastrukturu təqdim etdik.
 
-- İnteraktiv canlı dərs paneli
-- Tələbə tərəqqi analitikası və qiymətləndirmə portalı
-- Müəllimlər üçün xüsusi məzmun idarəetməsi
+- Veb-sayt dizaynı və inkişafı
+- Vizual identitet və dizayn
+- Korporativ e-poçt xidmətləri
+- Hostinq və infrastruktur quraşdırması

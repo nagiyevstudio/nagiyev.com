@@ -1,20 +1,17 @@
 ---
-name: "LexAI Systems"
+name: "STANNUM Training & Consulting"
 logo: "/images/clients/ai/6.jpg"
 divisions:
   - "digital-systems-ai"
-industry: "Legal Tech"
-format: "AI Workflows & Integration"
-tech:
-  - "Next.js"
-  - "Python"
-  - "FastAPI"
-  - "OpenAI API"
+  - "product-design"
+industry: "Training & Consulting"
+format: "Website, Admin Panel, Design, Presentations, Hosting"
 order: 7
 ---
 
-LexAI streamlines legal operations. We built their automated document scanner and LLM compliance analysis workflow.
+STANNUM Training & Consulting is a professional training and consulting company. We developed their website with a custom admin panel, designed the visual identity and created business presentations.
 
-- LLM-based contract data extraction
-- Automated compliance report generation
-- Secure, encrypted document archive storage
+- Website design and development with admin panel
+- Visual identity and UI design
+- Business presentation design
+- Hosting and infrastructure setup

@@ -9,7 +9,7 @@ const divisionEntry = divisionEntries[0];
 const d = divisionEntry?.data;
 
 const aiProjects = await getCollection('projects', ({ data, id }) =>
-  data.division === 'digital-systems-ai' && id.startsWith('en/')
+  data.division.includes('digital-systems-ai') && id.startsWith('en/')
 );
 
 const projects = aiProjects.map((p) => ({

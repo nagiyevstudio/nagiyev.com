@@ -1,6 +1,8 @@
 ---
 title: "Logitaka"
-division: "digital-systems-ai"
+division:
+  - "digital-systems-ai"
+  - "product-design"
 type: "case-study"
 category: "System"
 year: 2026

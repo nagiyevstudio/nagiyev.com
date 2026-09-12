@@ -1,18 +1,19 @@
 ---
-name: "ApexPay Finance"
-logo: "/images/clients/design/1.jpg"
+name: "Amateur Astronomers Association of Azerbaijan"
+logo: "/images/clients/ai/ai_client_1.png"
 divisions:
+  - "digital-systems-ai"
   - "product-design"
-industry: "Fintech"
-format: "UI/UX & Branding"
-tech:
-  - "Figma"
-  - "Photoshop"
-order: 2
+  - "media-production"
+industry: "Elm və Təhsil"
+format: "Loqo, Brendbuk, Veb-Sayt, Foto və Video, SMM"
+projectSlug: "astronomy-az"
+order: 1
 ---
 
-ApexPay sərhədlərarası ödənişləri sadələşdirən müasir fintex platformasıdır. Biz onların tam vizual identifikasiyasını və mobil UI sistemini yaratdıq.
+Azərbaycan Həvəskar Astronomlar Assosiasiyası — Astronomy.az platformasının arxasında duran təşkilat, Azərbaycan internetində ən qədim astronomiya saytlarından biri. Biz üç istiqamət üzrə tam paket təqdim etdik.
 
-- Tam brendinq və korporativ üslub kitabçası
-- Mobil tətbiq dizaynı (iOS və Android)
-- İnteraktiv marketinq səhifəsi
+- Loqo və brendbuk dizaynı
+- Veb-sayt dizaynı və inkişafı (NETTY 2023 — Ən Yaxşı Elmi-Populyar Sayt)
+- Foto və video çəkilişləri
+- Sosial media idarəetməsi

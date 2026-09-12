@@ -1,6 +1,8 @@
 ---
 title: "NoBo"
-division: "digital-systems-ai"
+division:
+  - "digital-systems-ai"
+  - "product-design"
 type: "case-study"
 category: "CRM Sistemi"
 year: 2026

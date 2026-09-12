@@ -1,18 +1,17 @@
 ---
-name: "Aura Homes"
-logo: "/images/clients/design/3.jpg"
+name: "PulPal"
+logo: "/images/clients/ai/ai_client_3.png"
 divisions:
   - "product-design"
-industry: "Daşınmaz Əmlak"
-format: "UI/UX Dizayn və Sistem"
-tech:
-  - "Figma"
-  - "Tailwind CSS"
+  - "digital-systems-ai"
+industry: "Fintech / Ödənişlər"
+format: "Loqo, Brendbuk, Məhsul Dizaynı, Veb-Sayt və Kabinat İnkişafı"
 order: 4
 ---
 
-Aura Homes premium daşınmaz əmlak agentliyidir. Biz onların axtarış təcrübəsini dizayn etdik və genişlənən dizayn sistemi yaratdıq.
+PulPal ödəniş ekvarinq sistemidir. Biz tam brend identiteti, çoxplatformalı məhsul dizaynı və veb platformanın tam inkişafını təqdim etdik.
 
-- İstifadəçi xəritəsinin qurulması və UX araşdırması
-- Masaüstü və mobil veb interfeys dizaynı
-- Ətraflı komponent dizayn sistemi kitabxanası
+- Loqo dizaynı və brendbuk
+- Veb-sayt, istifadəçi kabinatı və mobil tətbiq üçün məhsul dizaynı
+- Veb-sayt dizaynı və inkişafı
+- İstifadəçi kabinatı dizaynı və inkişafı

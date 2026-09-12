@@ -1,19 +1,18 @@
 ---
-name: "Baku Steel Industries"
-logo: "/images/clients/media/9.jpg"
+name: "BillKill"
+logo: "/images/clients/ai/ai_client_5.png"
 divisions:
-  - "media-production"
-industry: "Manufacturing"
-format: "Media & Corporate Presentation"
-tech:
-  - "RED Helium"
-  - "Premiere Pro"
-  - "InDesign"
+  - "product-design"
+  - "digital-systems-ai"
+industry: "Fintech / Payments"
+format: "Logo, Design, Website, Dashboard, Mobile App, Ongoing Support"
 order: 10
 ---
 
-Baku Steel Industries is a leading manufacturer. We shot their corporate presentation video and designed their printed catalog.
+BillKill is a payment system. We built the entire product from scratch — brand identity, full-stack development and ongoing support.
 
-- 10-minute high-end manufacturing video
-- Industrial facility aerial & ground photography
-- Premium print catalog layouts
+- Logo and visual identity design
+- Website design and development
+- Payment user dashboard design and development
+- Mobile application design and development (iOS & Android)
+- Ongoing maintenance and support

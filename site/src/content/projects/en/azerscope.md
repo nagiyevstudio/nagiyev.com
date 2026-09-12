@@ -1,6 +1,9 @@
 ---
 title: "AzerScope"
-division: "digital-systems-ai"
+division:
+  - "digital-systems-ai"
+  - "product-design"
+  - "media-production"
 type: "case-study"
 category: "Product"
 year: 2026

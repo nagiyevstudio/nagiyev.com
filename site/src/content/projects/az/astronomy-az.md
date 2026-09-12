@@ -1,6 +1,9 @@
 ---
 title: "Astronomy.az"
-division: "digital-systems-ai"
+division:
+  - "digital-systems-ai"
+  - "product-design"
+  - "media-production"
 type: "case-study"
 category: "Elmi Kommunikasiya"
 year: 2023

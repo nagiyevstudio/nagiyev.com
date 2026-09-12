@@ -1,20 +1,15 @@
 ---
-name: "VoltGrid Utilities"
+name: "Ministry of Education"
 logo: "/images/clients/ai/10.jpg"
 divisions:
-  - "digital-systems-ai"
-industry: "Enerji"
-format: "AI Analitika və Monitorinq"
-tech:
-  - "Python"
-  - "React"
-  - "TimescaleDB"
-  - "Docker"
+  - "product-design"
+industry: "Dövlət / Təhsil"
+format: "Məhsul Dizaynı, Loqo, CRM Dizaynı"
 order: 11
 ---
 
-VoltGrid ağıllı enerji monitorudur. Biz onların yük proqnozlaşdırma mühərrikini və avtomatik xəbərdarlıq tətikləyicilərini hazırladıq.
+Azərbaycan Respublikasının Təhsil Nazirliyi. Biz şagird və işçilərin davamiyyətinin izlənməsi üçün pilot CRM sisteminin məhsul dizaynı, loqo və UI dizaynını inkişaf etdirdik.
 
-- Yük proqnozlaşdırılması üzrə maşın öyrənməsi modeli
-- TimescaleDB vaxt seriyası məlumat bazası inteqrasiyası
-- Şəbəkə sağlamlığı haqqında hesabat paneli UI
+- Loqo və vizual identitet dizaynı
+- Davamiyyət izləmə CRM-i üçün məhsul dizaynı
+- Şagird və işçi idarəetmə interfeysi üçün UI/UX

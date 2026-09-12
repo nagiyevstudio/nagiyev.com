@@ -1,20 +1,17 @@
 ---
-name: "MediCore Solutions"
+name: "SELS Investments"
 logo: "/images/clients/ai/7.jpg"
 divisions:
+  - "product-design"
   - "digital-systems-ai"
-industry: "Healthcare"
-format: "Digital Infrastructure & Booking"
-tech:
-  - "Astro"
-  - "Typescript"
-  - "Node.js"
-  - "MongoDB"
+industry: "Investment"
+format: "Logo, Brandbook, Website, Corporate Email"
 order: 8
 ---
 
-MediCore is an online patient portal. We built the scheduling engine and automated doctor-patient communications.
+SELS Investments is an international investment company. We delivered a complete brand identity and digital presence package.
 
-- Custom patient booking and portal UI
-- Automated SMS & email notification system
-- EHR (Electronic Health Records) secure sync
+- Logo design and visual identity
+- Brandbook and corporate guidelines
+- Website design and development
+- Corporate email setup

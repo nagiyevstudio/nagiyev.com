@@ -17,6 +17,10 @@
 - If a task was blocked or failed, log it too: `[YYYY-MM-DD] phase/task-id — BLOCKED: reason`
 - If you made a design/code decision during a task, log it: `[YYYY-MM-DD] phase/task-id — DECISION: what and why`
 
+## 2026-09-07
+
+[2026-09-07] maint/deps — Updated project dependencies to latest versions (astro 7.3.1, @astrojs/sitemap 3.7.4, @iconify-json/lucide 1.2.130). Verified zero vulnerabilities and clean static build.
+
 ## 2026-07-11
 
 [2026-07-11] bugfix/modal-dots — Placed modal logo and division pill badges side-by-side using flex layout to align them with the close button and maintain a premium balanced layout.

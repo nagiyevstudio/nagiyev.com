@@ -9,7 +9,7 @@ const divisionEntry = divisionEntries[0];
 const d = divisionEntry?.data;
 
 const mediaProjects = await getCollection('projects', ({ data, id }) =>
-  data.division === 'media-production' && id.startsWith('en/')
+  data.division.includes('media-production') && id.startsWith('en/')
 );
 
 const projects = mediaProjects.map((p) => ({

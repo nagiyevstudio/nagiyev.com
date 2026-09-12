@@ -1,19 +1,16 @@
 ---
-name: "Heritage Art Foundation"
-logo: "/images/clients/media/2.jpg"
+name: "Blackyard"
+logo: "/images/clients/ai/ai_client_2.png"
 divisions:
-  - "media-production"
-industry: "Mədəniyyət və İncəsənət"
-format: "Media İstehsalı"
-tech:
-  - "Sony FX6"
-  - "Premiere Pro"
-  - "Lightroom"
+  - "digital-systems-ai"
+industry: "Müdafiə Sənayesi"
+format: "Veb-Sayt, Korporativ E-poçt, İT İnfrastruktur"
 order: 3
 ---
 
-Heritage Art Foundation ənənəvi sənətkarlığı sənədləşdirir və qoruyur. Biz onların yubiley sənədli filmini və arxiv foto qalereyasını hazırladıq.
+Blackyard müdafiə sənayesi şirkətidir. Biz veb-sayt inkişafı, korporativ e-poçt quraşdırması və baş ofisdə tam İT infrastrukturunun tətbiqini həyata keçirdik.
 
-- 15 dəqiqəlik korporativ sənədli film
-- Yüksək keyfiyyətli arxiv incəsənət fotoqrafiyası
-- Sosial media üçün promo vizual dəstlər
+- Veb-sayt dizaynı və inkişafı
+- Korporativ e-poçt quraşdırması
+- Avadanlıq quraşdırması və konfiqurasiya
+- Baş ofisdə şəbəkə və iş stansiyalarının quraşdırılması

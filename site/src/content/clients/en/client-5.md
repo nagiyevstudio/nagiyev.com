@@ -1,20 +1,15 @@
 ---
-name: "Vendora Retail"
+name: "DevX"
 logo: "/images/clients/ai/5.jpg"
 divisions:
   - "digital-systems-ai"
-industry: "Retail & E-commerce"
-format: "Full-Stack Dev & Computer Vision"
+industry: "Software"
+format: "Website Development"
 tech:
-  - "React"
-  - "Python"
-  - "OpenCV"
-  - "AWS"
+  - "Web Development"
 order: 6
 ---
 
-Vendora Retail is an automated supply chain. We implemented computer vision for shelf inventory tracking and automated demand forecasting.
+DevX is a software development company. We designed and developed their corporate website.
 
-- Computer vision model for inventory tracking
-- Integrated supplier automated portal
-- Real-time inventory alerting systems
+- Full website design and development

@@ -1,19 +1,18 @@
 ---
-name: "Baku Steel Industries"
-logo: "/images/clients/media/9.jpg"
+name: "BillKill"
+logo: "/images/clients/ai/ai_client_5.png"
 divisions:
-  - "media-production"
-industry: "İstehsalat"
-format: "Media və Korporativ Təqdimat"
-tech:
-  - "RED Helium"
-  - "Premiere Pro"
-  - "InDesign"
+  - "product-design"
+  - "digital-systems-ai"
+industry: "Fintech / Ödənişlər"
+format: "Loqo, Dizayn, Veb-Sayt, Kabinat, Mobil Tətbiq, Davamlı Dəstək"
 order: 10
 ---
 
-Baku Steel Industries aparıcı istehsalçıdır. Biz onların korporativ təqdimat videosunu çəkdik və çap kataloqunu dizayn etdik.
+BillKill ödəniş sistemidir. Biz bütün məhsulu sıfırdan qurduq — brend identiteti, tam stek inkişafı və davamlı dəstək.
 
-- 10 dəqiqəlik yüksək səviyyəli istehsalat videosu
-- Sənaye obyektinin havadan və yerdən foto çəkilişi
-- Premium çap kataloq tərtibatları
+- Loqo və vizual identitet dizaynı
+- Veb-sayt dizaynı və inkişafı
+- Ödəniş istifadəçi kabinatı dizaynı və inkişafı
+- Mobil tətbiq dizaynı və inkişafı (iOS & Android)
+- Davamlı texniki dəstək

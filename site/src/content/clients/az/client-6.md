@@ -1,20 +1,17 @@
 ---
-name: "LexAI Systems"
+name: "STANNUM Training & Consulting"
 logo: "/images/clients/ai/6.jpg"
 divisions:
   - "digital-systems-ai"
-industry: "Hüquq Texnologiyaları"
-format: "AI İş Axınları və İnteqrasiya"
-tech:
-  - "Next.js"
-  - "Python"
-  - "FastAPI"
-  - "OpenAI API"
+  - "product-design"
+industry: "Təlim və Konsaltinq"
+format: "Veb-Sayt, Admin Panel, Dizayn, Təqdimatlar, Hostinq"
 order: 7
 ---
 
-LexAI hüquqi əməliyyatları sadələşdirir. Biz onların avtomatlaşdırılmış sənəd skaneri və LLM komplayns analizi iş axınını qurduq.
+STANNUM Training & Consulting peşəkar təlim və konsaltinq şirkətidir. Biz onların veb-saytını fərdi admin panel ilə inkişaf etdirdik, vizual identiteti dizayn etdik və biznes təqdimatları yaratdıq.
 
-- LLM əsaslı müqavilə məlumatlarının çıxarılması
-- Avtomatlaşdırılmış komplayns hesabatlarının yaradılması
-- Təhlükəsiz, şifrələnmiş sənəd arxiv anbarı
+- Admin panelli veb-sayt dizaynı və inkişafı
+- Vizual identitet və UI dizaynı
+- Biznes təqdimat dizaynı
+- Hostinq və infrastruktur quraşdırması

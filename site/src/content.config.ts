@@ -9,7 +9,7 @@ const projectsCollection = defineCollection({
   schema: z.object({
     title: z.string(),
     slug: z.string().optional(),
-    division: z.enum(['digital-systems-ai', 'product-design', 'media-production']),
+    division: z.array(z.enum(['digital-systems-ai', 'product-design', 'media-production'])),
     type: z.enum(['case-study', 'design-showcase', 'media-portfolio']),
     category: z.string().optional(),
     year: z.number().optional(),

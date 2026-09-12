@@ -1,20 +1,15 @@
 ---
-name: "VoltGrid Utilities"
+name: "Ministry of Education"
 logo: "/images/clients/ai/10.jpg"
 divisions:
-  - "digital-systems-ai"
-industry: "Energy"
-format: "AI Analytics & Monitoring"
-tech:
-  - "Python"
-  - "React"
-  - "TimescaleDB"
-  - "Docker"
+  - "product-design"
+industry: "Government / Education"
+format: "Product Design, Logo, CRM Design"
 order: 11
 ---
 
-VoltGrid is a smart energy monitor. We developed their load forecasting engine and automated alert triggers.
+Ministry of Education of Azerbaijan. We developed product design, logo and UI design for a pilot CRM system for tracking student and staff attendance.
 
-- Load forecasting machine learning model
-- TimescaleDB time-series database integration
-- Grid health reporting dashboard UI
+- Logo and visual identity design
+- Product design for attendance tracking CRM
+- UI/UX for student and staff management interface

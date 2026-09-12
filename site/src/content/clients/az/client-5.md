@@ -1,20 +1,15 @@
 ---
-name: "Vendora Retail"
+name: "DevX"
 logo: "/images/clients/ai/5.jpg"
 divisions:
   - "digital-systems-ai"
-industry: "Pərakəndə satış və E-ticarət"
-format: "Full-Stack İnkişaf və Kompüter Görmə"
+industry: "Proqram Təminatı"
+format: "Veb-Sayt İnkişafı"
 tech:
-  - "React"
-  - "Python"
-  - "OpenCV"
-  - "AWS"
+  - "Veb İnkişaf"
 order: 6
 ---
 
-Vendora Retail avtomatlaşdırılmış tədarük zənciridir. Biz rəflərdəki inventarları izləmək üçün kompüter görmə qabiliyyətini və tələbi avtomatik proqnozlaşdırmağı tətbiq etdik.
+DevX proqram təminatı şirkətidir. Biz onların korporativ veb-saytını dizayn edib inkişaf etdirdik.
 
-- İnventar izləmə üçün kompüter görmə modeli
-- İnteqrasiya edilmiş təchizatçı avtomatlaşdırılmış portalı
-- Real vaxtda inventar xəbərdarlıq sistemləri
+- Tam veb-sayt dizaynı və inkişafı

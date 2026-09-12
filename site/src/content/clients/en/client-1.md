@@ -1,18 +1,19 @@
 ---
-name: "ApexPay Finance"
-logo: "/images/clients/design/1.jpg"
+name: "Amateur Astronomers Association of Azerbaijan"
+logo: "/images/clients/ai/ai_client_1.png"
 divisions:
+  - "digital-systems-ai"
   - "product-design"
-industry: "Fintech"
-format: "UI/UX & Branding"
-tech:
-  - "Figma"
-  - "Photoshop"
-order: 2
+  - "media-production"
+industry: "Science & Education"
+format: "Logo, Brandbook, Website, Photo & Video, SMM"
+projectSlug: "astronomy-az"
+order: 1
 ---
 
-ApexPay is a modern fintech platform simplifying cross-border payments. We created their complete visual identity and mobile UI system.
+Amateur Astronomers Association of Azerbaijan — the organization behind Astronomy.az, one of the oldest astronomy platforms in Azerbaijani internet. We delivered a complete package across all three divisions.
 
-- Complete branding and style guide
-- Mobile application design (iOS & Android)
-- Interactive marketing landing page
+- Logo and brandbook design
+- Website design and development (NETTY 2023 — Best Popular Science Website)
+- Photography and videography
+- Social media management

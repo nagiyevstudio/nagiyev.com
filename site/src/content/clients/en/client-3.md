@@ -1,18 +1,17 @@
 ---
-name: "Aura Homes"
-logo: "/images/clients/design/3.jpg"
+name: "PulPal"
+logo: "/images/clients/ai/ai_client_3.png"
 divisions:
   - "product-design"
-industry: "Real Estate"
-format: "UI/UX Design & System"
-tech:
-  - "Figma"
-  - "Tailwind CSS"
+  - "digital-systems-ai"
+industry: "Fintech / Payments"
+format: "Logo, Brandbook, Product Design, Website & Dashboard Development"
 order: 4
 ---
 
-Aura Homes is a premium real estate agency. We designed their search engine experience and created a scalable design system.
+PulPal is a payment acquiring system. We delivered a complete brand identity, multi-platform product design and full development of their web platform.
 
-- User journey mapping and UX research
-- Web interface design for desktop and mobile
-- Detailed component design system library
+- Logo design and brandbook
+- Product design for website, user dashboard and mobile app
+- Website design and development
+- User dashboard design and development

@@ -36,23 +36,6 @@ const t = {
 ---
 
 <div class="client-card reveal-el" data-client-id={client.id}>
-  <!-- Multi-disciplinary Indicator Dots -->
-  <div class="client-card__dots">
-    {divisions.map((div: string) => {
-      const colorVar = div === 'digital-systems-ai' ? 'var(--division-ai)' :
-                       div === 'product-design' ? 'var(--division-design)' :
-                       'var(--division-media)';
-      const titleText = t[div];
-      return (
-        <span 
-          class={`dot dot--${div}`} 
-          style={`background-color: ${colorVar};`}
-          title={titleText}
-        ></span>
-      );
-    })}
-  </div>
-
   <!-- Logo Container -->
   <div class="client-card__logo-wrapper">
     <img src={logo} alt={name} class="client-card__logo" loading="lazy" />
@@ -86,6 +69,21 @@ const t = {
       <span>{t.moreInfo}</span>
       <Icon name="lucide:arrow-up-right" class="icon" />
     </button>
+    <div class="client-card__dots">
+      {divisions.map((div: string) => {
+        const colorVar = div === 'digital-systems-ai' ? 'var(--division-ai)' :
+                         div === 'product-design' ? 'var(--division-design)' :
+                         'var(--division-media)';
+        const titleText = t[div];
+        return (
+          <span 
+            class={`dot dot--${div}`} 
+            style={`background-color: ${colorVar};`}
+            title={titleText}
+          ></span>
+        );
+      })}
+    </div>
   </div>
 
   <!-- Hidden Content Template (Read by modal Javascript) -->
@@ -155,21 +153,20 @@ const t = {
 
   /* Multi-disciplinary Dots */
   .client-card__dots {
-    position: absolute;
-    top: var(--space-4);
-    right: var(--space-4);
-    display: flex;
-    gap: var(--space-1-5 || var(--space-1));
-    z-index: 2;
+    display: inline-flex;
+    flex-direction: row;
+    gap: 6px;
+    margin-left: auto;
   }
 
   .dot {
-    display: block;
+    display: inline-block;
     width: 8px;
     height: 8px;
     border-radius: var(--radius-full);
     box-shadow: 0 0 4px rgba(0,0,0,0.15);
     transition: transform var(--transition-fast);
+    flex-shrink: 0;
   }
 
   .dot:hover {
@@ -269,6 +266,8 @@ const t = {
     margin-top: auto;
     border-top: 1px solid rgba(28, 25, 23, 0.05);
     padding-top: var(--space-3);
+    display: flex;
+    align-items: center;
   }
 
   .btn-more {

@@ -1,20 +1,18 @@
 ---
-name: "EduSphere Portal"
+name: "Allied Legal Partners"
 logo: "/images/clients/ai/8.jpg"
+url: "https://alplaw.az"
 divisions:
   - "digital-systems-ai"
-industry: "Ed-Tech"
-format: "Interactive Web Platform"
-tech:
-  - "React"
-  - "Node.js"
-  - "GraphQL"
-  - "PostgreSQL"
+  - "product-design"
+industry: "Legal"
+format: "Website, Design, Email Services, Hosting"
 order: 9
 ---
 
-EduSphere is an interactive online school. We designed and developed the live classroom and student metrics portal.
+Allied Legal Partners is a legal services company. We delivered website design and development, visual design, email services and hosting infrastructure.
 
-- Interactive live class dashboard
-- Student progress analytics and grading portal
-- Custom content management for teachers
+- Website design and development
+- Visual identity and design
+- Corporate email services
+- Hosting and infrastructure setup

@@ -1,20 +1,17 @@
 ---
-name: "MediCore Solutions"
+name: "SELS Investments"
 logo: "/images/clients/ai/7.jpg"
 divisions:
+  - "product-design"
   - "digital-systems-ai"
-industry: "Səhiyyə"
-format: "Rəqəmsal İnfrastruktur və Rezervasiya"
-tech:
-  - "Astro"
-  - "Typescript"
-  - "Node.js"
-  - "MongoDB"
+industry: "İnvestisiya"
+format: "Loqo, Brendbuk, Veb-Sayt, Korporativ E-poçt"
 order: 8
 ---
 
-MediCore onlayn xəstə portalıdır. Biz cədvəl mühərrikini qurduq və həkim-xəstə kommunikasiyalarını avtomatlaşdırdıq.
+SELS Investments beynəlxalq investisiya şirkətidir. Biz tam brend identiteti və rəqəmsal varlıq paketi təqdim etdik.
 
-- Xüsusi xəstə rezervasiyası və portal UI
-- Avtomatlaşdırılmış SMS və e-poçt bildiriş sistemi
-- EHR (Elektron Sağlamlıq Qeydləri) təhlükəsiz sinxronizasiyası
+- Loqo dizaynı və vizual identitet
+- Brendbuk və korporativ qaydalar
+- Veb-sayt dizaynı və inkişafı
+- Korporativ e-poçt quraşdırması

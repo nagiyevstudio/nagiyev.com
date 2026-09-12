@@ -44,7 +44,7 @@ const formattedProjects = projects.map((p) => ({
               <div class="project-card__placeholder"></div>
             )}
             <div class="project-card__content">
-              <span class="project-card__division">{p.division.replace('-', ' ')}</span>
+              <span class="project-card__division">{Array.isArray(p.division) ? p.division[0].replace(/-/g, ' ') : p.division.replace(/-/g, ' ')}</span>
               <h3>{p.title}</h3>
               <p>{p.summary}</p>
             </div>

@@ -1,6 +1,8 @@
 ---
 title: "Phi"
-division: "digital-systems-ai"
+division:
+  - "digital-systems-ai"
+  - "product-design"
 type: "case-study"
 category: "AI System"
 year: 2026

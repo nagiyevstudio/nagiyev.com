@@ -29,13 +29,14 @@ const t = {
   viewMore: isAz ? "Digər layihələrə baxın" : "View more projects"
 };
 
-const getLocalizedDivision = (div: string) => {
+const getLocalizedDivision = (div: string | string[]) => {
+  const d = Array.isArray(div) ? div[0] : div;
   if (isAz) {
-    if (div === 'digital-systems-ai') return 'Rəqəmsal Sistemlər və AI';
-    if (div === 'product-design') return 'Məhsul Dizaynı';
-    if (div === 'media-production') return 'Media İstehsalı';
+    if (d === 'digital-systems-ai') return 'Rəqəmsal Sistemlər və AI';
+    if (d === 'product-design') return 'Məhsul Dizaynı';
+    if (d === 'media-production') return 'Media İstehsalı';
   }
-  return div.replace('-', ' ');
+  return d.replace('-', ' ');
 };
 ---
 
