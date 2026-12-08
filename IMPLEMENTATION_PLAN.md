@@ -350,8 +350,8 @@
 - [ ] Test desktop: Chrome, Firefox, Safari
 - [ ] Verify SEO meta on every page (title, description, OG)
 - [ ] Verify heading hierarchy (single h1 per page)
-- [ ] Verify sitemap.xml
-- [ ] Verify robots.txt
+- [x] Verify sitemap.xml — 2026-12-08, live: 22 URLs, all on `https://www.nagiyev.com`
+- [x] Verify robots.txt — 2026-12-08, live: Sitemap points at `https://www.nagiyev.com/sitemap-index.xml`
 - [ ] Accessibility: keyboard navigation, focus states, alt texts
 - [ ] Cross-browser CSS check
 
@@ -360,7 +360,7 @@
 - [x] Configure GitHub Actions FTP Deploy workflow (with build step, port 21, and FTP secrets)
 - [x] `npm run build` → verify `/dist` output
 - [x] Upload `/dist` contents to hosting (main domain root)
-- [x] Configure `.htaccess` for clean URLs and 404 redirect
+- [x] Configure `.htaccess` for clean URLs and 404 redirect — clean URLs come from Astro's directory output; the 404 part was checked off but never actually configured (no `.htaccess` existed on the server, Apache served its own default). Fixed 2026-12-08 with `ErrorDocument 404 /404.html`.
 - [x] Verify all routes work on live domain
 - [x] Verify SSL is active
 

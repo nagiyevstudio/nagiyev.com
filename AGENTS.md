@@ -32,9 +32,9 @@ This stack is final. Work within it.
 
 | Domain                | Purpose                    |
 | --------------------- | -------------------------- |
-| `nagiyevstudio.com`   | Everything. Static site.   |
+| `www.nagiyev.com`     | Everything. Static site. Canonical host. |
 
-No subdomains. No CDN. All assets live in the project.
+The apex `nagiyev.com` is a server alias serving the same docroot byte-for-byte; canonical tags point at `www`. No CDN. All assets live in the project. `nagiyevstudio.com` is an obsolete name that no longer resolves — do not use it.
 
 ---
 
@@ -186,33 +186,39 @@ If blocked waiting for design direction, log it: `[date] phase/task-id — BLOCK
     ClientLogo.astro
   /pages/
     index.astro
-    about.astro
+    llms.txt.ts          ← generated /llms.txt (llmstxt.org v2.1)
     contact.astro
     digital-systems-ai.astro
     product-design.astro
     media-production.astro
     work.astro
-    projects/[slug].astro
+    404.astro
+    projects/[...slug].astro
+    az/                  ← mirror of every EN page
   /styles/
     global.css
-  /assets/
+    tokens.css
   content.config.ts
 /public/
   /images/
     /projects/
     /divisions/
+    /clients/
     /common/
   robots.txt
-  favicon.ico
+  .htaccess              ← AddCharset utf-8 .txt
 astro.config.mjs
 package.json
 ```
+
+There is no `about.astro` route: `pages/{en,az}/about.md` exists but is unused. A fourth collection, `clients/{en,az}`, backs the client cards on the division pages.
 
 ---
 
 ## Current Status
 
-🟡 **Planning complete. Phase 0 (Project Setup) next.**
+🟢 **Live at https://www.nagiyev.com.** Astro static site, EN + AZ, 23 pages, deployed by GitHub Actions → FTPS on push to `main`.
 
-Implementation plan rewritten for Astro static site approach. ~75 tasks across 4 phases.
-See `IMPLEMENTATION_PLAN.md` to begin.
+Phases 0–3 are largely complete. 23 tasks remain open in `IMPLEMENTATION_PLAN.md`: per-division work listings (`/digital-systems-ai/work/` etc.), the About page (content exists at `pages/*/about.md` but there is no route), and Phase 4 polish/QA (image optimization, Lighthouse, cross-browser and accessibility checks).
+
+Maintenance 2026-12-08: canonical/OG/JSON-LD/sitemap moved off the dead `nagiyevstudio.com` domain, footer and Telegram contact links fixed, AZ division title translated, dependencies updated (0 advisories), generated `/llms.txt` added. See `DEVLOG.md`.
