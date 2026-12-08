@@ -8,9 +8,9 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@iconify-json/lucide": "^1.2.130",
-    "astro": "^7.3.1",
+    "@astrojs/sitemap": "^3.7.7",
+    "@iconify-json/lucide": "^1.2.165",
+    "astro": "^7.4.14",
     "astro-icon": "^1.1.5"
   }
 }
