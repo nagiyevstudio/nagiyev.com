@@ -1,6 +1,10 @@
-# Встроенная страница 404, а не ссылка на файл: подзапрос за /404.html на этом
-# хостинге падает (см. DEVLOG 2026-12-08), из-за чего Apache отдаёт свою заглушку.
-ErrorDocument 404 "<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>404: Page Not Found</title><style>body{font-family:Inter,system-ui,sans-serif;background:rgb(250,250,249);color:rgb(28,25,23);display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;text-align:center;padding:1.5rem}h1{font-size:2.25rem;letter-spacing:-.03em;margin:0 0 1rem}p{color:rgb(120,113,108);margin:0 0 .4rem;line-height:1.6}a{color:rgb(0,85,255);text-decoration:none;font-weight:500}</style><main><h1>404: Page Not Found</h1><p>The page you are looking for does not exist or has been moved.</p><p lang='az'>Axtardığınız səhifə mövcud deyil və ya köçürülüb.</p><p style='margin-top:1.75rem'><a href='/'>Nagiyev Studio →</a></p></main></html>"
+# Страница 404. НЕ ДЕЙСТВУЕТ на этом хостинге: проверено 2026-12-08 на двух
+# формах — ссылкой на файл и встроенной строкой — Apache в обоих случаях отдаёт
+# свою заглушку. Причина: общий сломанный ErrorDocument задан на уровне сервера
+# и из .htaccess не перекрывается (то же без .htaccess на vault.nagiyev.com).
+# AddCharset при этом работает. Кастомную страницу даёт cPanel → Error Pages.
+# Сам файл /404.html собирается Astro и лежит в dist. См. DEVLOG.
+ErrorDocument 404 /404.html
 
 <IfModule mod_mime.c>
   AddCharset utf-8 .txt
