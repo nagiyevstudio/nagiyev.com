@@ -1,6 +1,6 @@
 ---
 key: "digital-systems-ai"
-title: "Digital Systems & AI"
+title: "Rəqəmsal Sistemlər və AI"
 subtitle: "Real biznes məntiqi əsasında qurulan rəqəmsal sistemlər."
 description: "Veb-saytlar və portallardan tutmuş CRM məntiqi, istehsalat hesabatları, fintech məhsulları və AI iş axınlarına qədər — Nagiyev Studio real əməliyyatları dəstəkləyən rəqəmsal sistemlər qurur."
 

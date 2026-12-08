@@ -17,6 +17,15 @@
 - If a task was blocked or failed, log it too: `[YYYY-MM-DD] phase/task-id — BLOCKED: reason`
 - If you made a design/code decision during a task, log it: `[YYYY-MM-DD] phase/task-id — DECISION: what and why`
 
+## 2026-12-08
+
+[2026-12-08] bugfix/az-title — `divisions/az/digital-systems-ai.md` title was still English ("Digital Systems & AI") while the other two AZ divisions were translated; set to "Rəqəmsal Sistemlər və AI", matching the existing fallback in `az/digital-systems-ai.astro`. Fixes the AZ page `<title>`, the AZ homepage direction card and the llms.txt entry. EN title unchanged.
+[2026-12-08] feat/llms-txt — Added generated `/llms.txt` (llmstxt.org v2.1) via `src/pages/llms.txt.ts`: H1 + blockquote + `Base URL:` + notes, then H2 sections Directions / Case studies / Studio / Azərbaycan dili. Built from the divisions and projects collections so it cannot go stale; 22 links, every one verified against a real file in `dist`. Added `public/.htaccess` with `AddCharset utf-8 .txt` — the server had no `.htaccess` at all, and Apache was serving `text/plain` without charset, which mangles Azerbaijani text for clients that default to ISO-8859-1.
+[2026-12-08] maint/deps — Updated astro 7.3.1→7.4.14, @astrojs/sitemap 3.7.4→3.7.7, @iconify-json/lucide 1.2.130→1.2.165 + `npm audit fix` for transitive deps. Closed all 9 advisories (7 high, 2 moderate: astro XSS, devalue, sharp/librsvg, vite, zod, undici, svgo, source-map-js, smol-toml); `npm audit` now 0. Verified Node engine floor 22.23.4 against CI `node-version: '22'` (resolves to v22.23.5). Rebuild clean: 23 pages, 22 sitemap URLs, icons render.
+[2026-12-08] bugfix/contacts — Footer contact links were empty placeholders (`https://wa.me/`, `https://t.me/`, `tel:+994`); filled with the real values from /contact. Telegram href on /contact and /az/contact pointed to `t.me/nagiyevstudio`, which does not exist (verified: Telegram returns an empty stub) while the label read `@faiknagiyev`; corrected href to `t.me/faiknagiyev` in both locales.
+[2026-12-08] bugfix/seo-domain — DECISION: canonical host is `https://www.nagiyev.com` (apex `nagiyev.com` serves byte-identical content; author chose canonical tag only, no 301). `astro.config.mjs` site, robots.txt Sitemap and all 22 sitemap URLs pointed at `nagiyevstudio.com`, a domain that does not resolve. BaseLayout now derives canonical/og:url/JSON-LD url+logo from `Astro.site` instead of four hardcoded strings.
+[2026-12-08] bugfix/og-image — `og:image` was a relative path, so social crawlers could not resolve it; made absolute and added the missing `twitter:image`. Local `dist` was stale (pre-favicon build); rebuilt.
+
 ## 2026-09-07
 
 [2026-09-07] maint/deps — Updated project dependencies to latest versions (astro 7.3.1, @astrojs/sitemap 3.7.4, @iconify-json/lucide 1.2.130). Verified zero vulnerabilities and clean static build.
